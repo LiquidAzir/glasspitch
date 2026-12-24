@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "GlassPitch",
+  "description": "Play a match on the pitch.",
+  "appearance": {
+    "theme_color": "#1B6052",
+    "icon": {
+      "src": "../display-icon.png",
+      "type": "monochrome"
+    }
+  }
+}
